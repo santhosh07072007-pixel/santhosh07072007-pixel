@@ -17,7 +17,7 @@
 
 - ⚡ Fun fact: **I spend more time naming variables than writing code 😄**
 
-- 🌐 Portfolio: **[Explore My Digital Presence](portfolio-flame-phi-v1btwkjs10.vercel.app)**
+- 🌐 Portfolio: **[Explore My Digital Presence](https://portfolio-flame-phi-v1btwkjs10.vercel.app/)**
 
 - 📄 Know about my experiences: **[Resume](https://drive.google.com/file/d/1o5Zzef1nLFoUa47MXE0JlVjDNWYcgWJQ/view?usp=sharing)**
 
